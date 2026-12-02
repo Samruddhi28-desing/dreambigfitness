@@ -1,0 +1,6 @@
+{
+  "name": "DreamBig Fitness",
+  "description": "DreamBig Fitness in Sanaswadi, Maharashtra — strength training, cardio, Zumba, yoga, body composition analysis, and guided coaching at 3rd Floor, Mayuri Residency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
