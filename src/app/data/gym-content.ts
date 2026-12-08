@@ -55,7 +55,7 @@ export const BUSINESS_INFO = {
   emailHref: 'mailto:Dreambigfitness2022@gmail.com',
   hours: {
     morningLabel: 'Morning',
-    morningTime: '5:00 AM – 10:00 AM',
+    morningTime: '3:00 AM – 10:00 AM',
     eveningLabel: 'Evening',
     eveningTime: '4:30 PM – 9:00 PM',
   },
