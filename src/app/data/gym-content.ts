@@ -41,7 +41,7 @@ export interface GalleryPhoto {
 
 export const BUSINESS_INFO = {
   name: 'DreamBig Fitness ',
-  shortTagline: '',
+  shortTagline: 'Train Hard. Stay Strong. Dream Big.',
   addressLine1: '3rd Floor, Mayuri Residency,',
   addressLine2: 'Ramnagar, Sanaswadi,',
   addressLine3: 'Maharashtra 412208',
