@@ -113,7 +113,7 @@ export const WHY_CHOOSE_ITEMS: WhyChooseItem[] = [
   {
     id: 'staff',
     icon: 'groups',
-    title: 'Helpful & Friendly Staff',
+    title: 'ghan staff',
     description:
       'A dedicated coaching and floor team available across morning and evening batches to guide form, posture, and workout routines.',
     image: '/assets/aistudio/team_4600d156.PNG',
