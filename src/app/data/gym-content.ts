@@ -40,7 +40,7 @@ export interface GalleryPhoto {
 }
 
 export const BUSINESS_INFO = {
-  name: 'DreamBig Fitness',
+  name: 'DreamBig Fitness ',
   shortTagline: 'Your strength. Your journey. Your transformation.',
   addressLine1: '3rd Floor, Mayuri Residency,',
   addressLine2: 'Ramnagar, Sanaswadi,',
@@ -86,7 +86,7 @@ export const HERO_MEDIA = {
 
 export const ABOUT_MEDIA = {
   primaryImage: '/assets/aistudio/office_eda78155.PNG',
-  primaryAlt: 'DreamBig Fitness entrance featuring DB Fitness branding, Zumba Section door, and community trek posters',
+  primaryAlt: 'DreamBig Fitness samruddhi entrance featuring DB Fitness branding, Zumba Section door, and community trek posters',
   secondaryImage: '/assets/aistudio/gym_outside_b11e6f42.PNG',
   secondaryAlt: 'Mayuri Residency building exterior in Ramnagar, Sanaswadi showing DreamBig Fitness on the 3rd floor',
 };
